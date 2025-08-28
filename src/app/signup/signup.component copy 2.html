@@ -1,0 +1,41 @@
+<head>
+    <title>My List of tasks</title>
+</head>
+<body>
+    <div class="Task-container">
+        <h2>My List of tasks</h2>
+        <!-- <form id="tasks-form"> -->
+            <div class="input-group">
+                <label for="application">application</label>
+                <input type="text" id="application" name="application"  [(ngModel)]="application" required>
+            </div>
+            <div class="input-group">
+                <label for="tesat description">tesat description</label>
+                <input type="tesat description" id="tesat description" name="tesat description"  [(ngModel)]="description" required>
+            </div>
+
+           <div class="input-group">
+           
+                <label for="DUE Date">DUE Date</label>
+                <input type="date" id="datePicker" name="date" class="date-picker" [(ngModel)]="password">
+                    <p class="dd" id="selectedDate">Selected Date</p>
+            </div>
+
+            <div class="input-group"> 
+                <label for="names">names</label>
+                <input type="name" id="names" name="names" [(ngModel)]="names" required>
+                <!-- <input type="names" id="names" name="names" [(ngModel)]="names" required> -->
+            </div>
+
+
+
+            <button class="btn"  (click)="gtoservice()">submit</button>
+
+            <!-- <button class="select-kpis" (click)=" gtoservice()">submit -->
+
+            <!-- </button> -->
+        <!-- </form> -->     
+        <p id="error-message" class="error-message"></p>
+    </div>
+</body>
+

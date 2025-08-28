@@ -1,0 +1,378 @@
+ .mdh{
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    display: 100%;
+    margin: -20px -11px -27px 1px
+}
+.option{
+   padding-top: 2%;
+   display: 100%;
+   width: 100%;
+
+}
+body {
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    background-color: #f8f8f8;
+    text-align: center;
+}
+
+.frame{
+    display: flex;
+    
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ffffff;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+} 
+
+ .app-list{
+    text-align: center;
+    display: grid;
+    grid-template-columns: repeat(auto-fill,minmax(150px,1fr));
+    /* gap: 10px; */
+} 
+
+
+.logo {
+    font-size: 21px;
+    font-weight: bold;
+    color: #00458a;
+    
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    margin-right:auto;
+    margin-left: -6rem;
+    
+
+}
+
+.notifications {
+    position: relative;
+    margin-right: 20px;
+}
+
+.icon {
+    font-size: 20px;
+}
+
+.count {
+    position: absolute;
+    top: -5px;
+    right: -10px;
+    background-color: red;
+    color: white;
+    border-radius: 50%;
+    padding: 3px 5px;
+    font-size: 13px;
+    margin-top: -1rem;
+
+}
+
+
+
+    
+
+
+.container1{
+    /* display: ;
+    grid-template-columns:57% 43%;
+    column-gap: -1%;  */
+}
+
+.one{
+    
+    
+    margin: 1rem 1rem 0rem 1rem;
+    
+    color: #00458a;
+
+     
+
+}
+.two{
+    display: grid;
+    
+    grid-template-rows:50% 50% ;
+    color: #00458a;
+    font: weight ;
+    margin: 3rem 3rem 3rem 3rem;
+
+}
+
+.setup-buttom{
+    background-color: #007bff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+
+}
+    
+.three{
+       
+        background-color: #f8f8f8;
+     
+        border-radius: 10px; 
+        color: #00458a;
+        font: weight 30%;
+        margin-top: 2rem;
+        
+    }  
+
+
+
+                     /* bottom */
+.container2{
+    text-align: center;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    justify-content: center;
+    align-items: center;
+    width: 90%;
+    margin: 5rem 5rem 5rem 5rem;
+
+}
+
+h2{
+    margin-bottom: 20px;
+    justify-content: center;
+    align-items: center;
+    width: 90%;;
+    margin: 0;
+}
+
+.select-kpis{
+    display: flex;
+    justify-content: center;
+    padding: 10px 20px ;
+    color: #12416e;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+    
+    padding-left: 2rem;
+    padding-right: 2rem;
+    font-weight: 500;
+    font-size: large;
+
+    
+
+    
+}
+
+.select-kpis:hover{
+    background-color: #12416e;
+    color: #ffffff;
+    font-weight:bolder;
+}
+
+.discover-text{
+    background-color: #e7f4fa; 
+    border-radius: 10px;
+    text-align: center;
+    margin: 3rem 1rem 0rem 35rem;
+    font-size:large;
+
+    
+
+}
+
+.link{
+    color:#00458a;
+    text-decoration: none;
+    background-color:#e7f4fa;
+    width: 1px;
+}
+.link-hover{
+    text-decoration: underline;
+}
+
+                 
+ 
+ .pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0rem 1rem 1rem 1rem;
+    padding: 1% 0% 3%;
+
+ }
+ .pagination a{
+    text-decoration: none;
+    color: #00458a;
+    padding: 10px 15px;
+    border-radius: 5px;
+    border: 1px solid #00458a;
+    border: none;
+    
+    
+ }
+ .pagination a:hover {
+    background-color: #00458a;
+    color: white;
+ }
+ .pagination .active {
+    background-color: #00458a;
+    color: white;
+    font-weight: bold;
+
+ }
+
+ button{
+
+    padding-left: 15px;
+    padding-right: 15px;
+    border-radius: 9px;
+    size: 2px 2px 2px 2px;
+    background-color: #fff;
+   
+ } 
+
+   
+.container4{
+        max-width: 600px;
+        margin: auto;
+        background: white;
+        border-radius: 8px;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        padding: 20px;
+    }
+
+    .container4{
+        background-color: #e2dfdf;
+    }
+    .announcement{
+        margin-bottom: 20px;
+        padding: 27px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        background-color: #e9ecef;
+        text-align: center;
+        height: 24px;
+    }
+   
+    .info span {
+        font-weight: normal;
+        color: #555;
+       
+    }
+    .p{
+        margin-top: 10px;
+        line-height: 1.5;
+    }
+    
+
+    *{
+      
+      box-sizing: border-box;
+    }
+    .table-container{
+        padding: 0 4%;
+        margin: 9px auto 0;
+        overflow: auto;
+    }
+
+    .table{
+        width: 100%;
+        font-size: large;
+
+    }
+    .table thead tr th{
+        font-size: 14px;
+        font-weight: 500;
+        letter-spacing: 0.35px;
+        color: 1;
+        opacity: 12px;
+        padding: 12px;
+        vertical-align: top;
+        
+        font-size: large;
+        
+    }
+    .table tbody tr td{
+        font-size: 14px;
+        letter-spacing: 0.35;
+        font-weight: normal;
+        color: black;
+        padding: 14px;
+        
+    }
+    
+    .table .tbody tr td .btn{
+       
+        width: 130px;
+        text-decoration: none;
+        line-height: 35px;
+        display: inline-block;
+        font-weight: medium;
+        text-align: center;
+        vertical-align: middle;
+        user-select: none;
+        border: 1px solid transparent;
+        font-size: 14px;
+        opacity: 1;
+        }  
+
+       ::ng-deep .mdc-text-field--filled:not(.mdc-text-field--disabled){
+        background-color: #fff !important;
+        }
+        ::ng-deep .mdc-line-ripple::before{
+            position:fixed !important;
+        }
+
+        .mat-mdc-form-field-type-mat-select:not(.mat-form-field-disabled) .mat-mdc-text-field-wrapper {
+            border-radius: 40px !important;
+        }
+
+
+.material-symbols-outlined {
+  font-variation-settings:
+  'FILL' 0,
+  'wght' 400,
+  'GRAD' 0,
+  'opsz' 24
+}
+
+button img{
+    width: 130px;
+    height: 120px;
+    border-radius: 9px;
+    gap: 0px;
+    padding: 0rem;
+    margin: 0rem;
+}
+
+.tree{
+   border: none;
+}
+
+.tc{
+    inline-size: none;
+    background-color: #e5ecf5; 
+    border-radius: 9%;
+}
+
+.but{
+    border-radius: 15px;
+}
+
+
+
+  
+ 
